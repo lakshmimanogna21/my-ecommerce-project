@@ -1,0 +1,38 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+    section{
+    border: 5px solid;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    gap:30px
+            
+}
+.Product{
+    height: 240px;
+    width: 230px;
+    padding: 10px;
+     border: 3px solid;
+    border-radius: 5px; 
+}
+img{
+    height: 80px;
+    width: 100;
+}
+button{
+    background-color: blue;
+    height: 30px;
+    width: 90px;
+    color: white;
+    border-radius: 5px;
+    border-width: 0px;
+}
+.title{
+    font-size:smaller;
+}

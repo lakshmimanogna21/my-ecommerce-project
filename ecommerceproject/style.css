@@ -1,0 +1,34 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.mynav{
+    height: 50px;
+    width: 100%;
+    margin: 10px auto;
+    border: 3px solid;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    font-size: larger;
+    font-weight: 800;
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color: white
+}
+dark{
+    background-color: white;
+}
+body{
+    background: white;
+    color: black;
+}
+body.dark{
+    background: black;
+    color: white;
+}
